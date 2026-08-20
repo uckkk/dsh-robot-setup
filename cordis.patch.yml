@@ -1,0 +1,3 @@
+- insert:
+    - id: robot-setup
+      name: 'dsh-robot-setup'
